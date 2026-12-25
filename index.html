@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>數學遊樂園｜答題打怪的數學遊戲，附 12×12 乘法表練習</title>
+<meta name="description" content="答對數學題，就是你的攻擊。直接在網頁上打一場，再看五個世界的塔、26 款小遊戲與可以點的 12×12 乘法表。Android 免費下載，不需帳號。">
+<link rel="canonical" href="https://stevechou168.github.io/math-arcade/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stevechou168.github.io/math-arcade/">
+<link rel="alternate" hreflang="en" href="https://stevechou168.github.io/math-arcade/en/">
+<link rel="alternate" hreflang="x-default" href="https://stevechou168.github.io/math-arcade/en/">
+<meta name="theme-color" content="#2b1f73">
+<meta property="og:type" content="website">
+<meta property="og:title" content="數學遊樂園｜答題打怪的數學遊戲，附 12×12 乘法表練習">
+<meta property="og:description" content="答對數學題，就是你的攻擊。直接在網頁上打一場，再看五個世界的塔、26 款小遊戲與可以點的 12×12 乘法表。Android 免費下載，不需帳號。">
+<meta property="og:url" content="https://stevechou168.github.io/math-arcade/">
+<meta property="og:image" content="https://stevechou168.github.io/math-arcade/assets/og_zh.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" sizes="32x32" href="assets/icon-32.png">
+<link rel="icon" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"MobileApplication","name":"數學遊樂園","operatingSystem":"Android 7.0+","applicationCategory":"GameApplication","description":"答對數學題，就是你的攻擊。直接在網頁上打一場，再看五個世界的塔、26 款小遊戲與可以點的 12×12 乘法表。Android 免費下載，不需帳號。","url":"https://stevechou168.github.io/math-arcade/","image":"https://stevechou168.github.io/math-arcade/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.tdc.mathapp","inLanguage":["zh-Hant","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"永動創意工作室","url":"https://stevechou168.github.io/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"數學遊樂園要付費嗎？","acceptedAnswer":{"@type":"Answer","text":"免費下載，App 裡沒有要付錢的項目，也不需要帳號。"}},{"@type":"Question","name":"有廣告嗎？","acceptedAnswer":{"@type":"Answer","text":"有兩種。部分內頁底部有橫幅，例如卡片圖鑑、成就和設定；獎勵影片只有你自己點了才會播放。五個主分頁和遊玩畫面都不放橫幅。"}},{"@type":"Question","name":"沒有網路能玩嗎？","acceptedAnswer":{"@type":"Answer","text":"遊戲內容不需要網路。廣告和看影片拿獎勵才需要連線。"}},{"@type":"Question","name":"適合什麼程度？","acceptedAnswer":{"@type":"Answer","text":"從 20 以內加減，到二位數乘除、混合運算與括號都有，難度會依你的表現調整。目標對象是 13 歲以上的一般玩家。"}},{"@type":"Question","name":"乘法表練到多少？","acceptedAnswer":{"@type":"Answer","text":"練到 12×12。可以聽朗誦、做小考，也能看自己完成了幾行。"}},{"@type":"Question","name":"進度存在哪裡？","acceptedAnswer":{"@type":"Answer","text":"名字、進度和設定都存在你的裝置上。"}},{"@type":"Question","name":"支援哪些語言和手機？","acceptedAnswer":{"@type":"Answer","text":"繁體中文和英文，題目可以朗讀。目前只有 Android 版，需要 Android 7.0 以上。"}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="bar">
+  <a class="brand" href="#main"><img src="assets/icon.webp" alt="" width="40" height="40"><span>數學遊樂園</span></a>
+  <nav><a href="#tower">勇者冒險</a><a href="#table">乘法表</a><a href="#games">小遊戲</a><a href="#faq">常見問題</a></nav>
+  <details class="menu"><summary>選單</summary><div><a href="#tower">勇者冒險</a><a href="#table">乘法表</a><a href="#games">小遊戲</a><a href="#faq">常見問題</a></div></details>
+  <a class="lang" href="en/" lang="en" hreflang="en">English</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero__top">
+    <h1><span>答對數學題，</span> <span>就是你的攻擊。</span></h1>
+    <div class="hero__side"><p>選對答案，打倒牠。這裡可以直接玩一場。</p><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.mathapp&amp;hl=zh-TW">到 Google Play 免費下載</a><small>Android 7.0 以上，不需帳號</small></div>
+  </div>
+  <div class="demo" id="demo" role="group" aria-label="勇者冒險試玩">
+    <div class="stage" id="stage">
+      <div class="scene" id="scene" style="background-image:url(assets/world/forest.webp)"></div>
+      <div class="plate"><b id="world">翡翠森林</b><span id="floors">第 1–10 層</span></div>
+      <button class="sound" id="sound" type="button">♪ 開音樂</button>
+      <div class="hearts" id="hearts" role="img" aria-label="剩下 3 顆心"><i></i><i></i><i></i></div>
+      <img class="knight" id="knight" src="assets/hero.webp" alt="" width="408" height="612">
+      <div class="foe" id="foe">
+        <div class="meters"><b id="mobname">啃葉青蟲</b><div class="meter meter--hp"><i id="hp"></i></div><div class="meter meter--cast"><i id="cast"></i></div><small>詠唱</small></div>
+        <img id="mob" src="assets/mob/forest.webp" alt="">
+      </div>
+    </div>
+    <div class="quiz" id="quiz">
+      <div class="quiz__ask"><span class="spell" id="spell">加法斬</span><p class="ask" id="ask">8 + 7 = <em>?</em></p></div>
+      <div class="picks" id="picks"><button class="brick" type="button">13</button><button class="brick" type="button">15</button><button class="brick" type="button">5</button><button class="brick" type="button">16</button></div>
+      <p class="say" id="say" aria-live="polite">選一個答案，出招。</p>
+    </div>
+    <div class="over" id="over" hidden><h2 id="overh"></h2><p id="overp"></p><div><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.mathapp&amp;hl=zh-TW">到 Google Play 免費下載</a><button class="plain" id="again" type="button"></button></div></div>
+  </div>
+</section>
+
+<section class="tower" id="tower">
+  <div class="intro"><h2>一座塔，五個世界</h2><p>從最底下開始爬。越往上，題目越難，每個世界每 5 層就有一場首領戰。首領長什麼樣子，這裡只給影子。</p></div>
+  <div class="tower__body">
+    <ol class="floors" reversed>
+      <li class="roof"><b>50 層以上</b><span>進入輪迴挑戰，難度依你的表現調整。</span></li>
+      <li class="band" style="background-image:url(assets/world/temple.webp)">
+        <div class="band__plate"><span>第 41–50 層</span><h3>秩序神殿</h3><p>進階混合與大數運算</p></div>
+        <img class="band__boss" src="assets/boss/temple.webp" alt="首領的影子">
+        <img class="band__mob" src="assets/mob/temple.webp" alt="沉默石像">
+      </li>
+      <li class="band" style="background-image:url(assets/world/frost.webp)">
+        <div class="band__plate"><span>第 31–40 層</span><h3>永凍冰原</h3><p>混合運算與括號</p></div>
+        <img class="band__boss" src="assets/boss/frost.webp" alt="首領的影子">
+        <img class="band__mob" src="assets/mob/frost.webp" alt="霜牙寒狼">
+      </li>
+      <li class="band" style="background-image:url(assets/world/inferno.webp)">
+        <div class="band__plate"><span>第 21–30 層</span><h3>灰燼魔界</h3><p>二位數乘除</p></div>
+        <img class="band__boss" src="assets/boss/inferno.webp" alt="首領的影子">
+        <img class="band__mob" src="assets/mob/inferno.webp" alt="火鬃野豬">
+      </li>
+      <li class="band" style="background-image:url(assets/world/sea.webp)">
+        <div class="band__plate"><span>第 11–20 層</span><h3>遺忘深海</h3><p>二位數加減、九九乘法</p></div>
+        <img class="band__boss" src="assets/boss/sea.webp" alt="首領的影子">
+        <img class="band__mob" src="assets/mob/sea.webp" alt="電擊水母">
+      </li>
+      <li class="band" style="background-image:url(assets/world/forest.webp)">
+        <div class="band__plate"><span>第 1–10 層</span><h3>翡翠森林</h3><p>20 以內加減</p></div>
+        <img class="band__boss" src="assets/boss/forest.webp" alt="首領的影子">
+        <img class="band__mob" src="assets/mob/forest.webp" alt="啃葉青蟲">
+      </li>
+    </ol>
+    <dl class="rules"><div><dt>加減乘除各有用處</dt><dd>加法斬攻擊，治癒術補心，十字斬集滿充能後威力最強，分裂斬能打斷首領的紅色詠唱。</dd></div><div><dt>怪物有弱點</dt><dd>從深海開始，用對弱點魔法，傷害變 1.5 倍。</dd></div><div><dt>首領有第二階段</dt><dd>血量過半，護甲再生、詠唱加速。每 10 層的首領要自己輸入答案。</dd></div><div><dt>答錯會看到算法</dt><dd>混合運算和首領題，還會一步一步算給你看。</dd></div></dl>
+  </div>
+</section>
+
+<section class="table" id="table">
+  <div class="table__side">
+    <h2>12×12 乘法表</h2><p>點任何一格，看它怎麼來。遮住答案，就能考自己。</p>
+    <div class="readout" id="readout" aria-live="polite"><b>點一格試試</b><span></span></div>
+    <button class="brick brick--wide" id="hide" type="button" aria-pressed="false">遮住答案</button>
+    <p class="fine">App 裡的乘法表可以聽朗誦、做小考，記錄背完哪幾行。</p>
+  </div>
+  <table id="grid"><caption>1 到 12 的乘法表</caption>
+    <thead><tr><th scope="col">×</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">10</th><th scope="col">11</th><th scope="col">12</th></tr></thead>
+    <tbody><tr><th scope="row">1</th><td class="sq"><button type="button" tabindex="0" data-r="1" data-k="1">1</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="2">2</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="3">3</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="4">4</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="5">5</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="6">6</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="7">7</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="8">8</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="9">9</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="10">10</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="11">11</button></td><td><button type="button" tabindex="-1" data-r="1" data-k="12">12</button></td></tr><tr><th scope="row">2</th><td><button type="button" tabindex="-1" data-r="2" data-k="1">2</button></td><td class="sq"><button type="button" tabindex="-1" data-r="2" data-k="2">4</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="3">6</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="4">8</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="5">10</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="6">12</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="7">14</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="8">16</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="9">18</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="10">20</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="11">22</button></td><td><button type="button" tabindex="-1" data-r="2" data-k="12">24</button></td></tr><tr><th scope="row">3</th><td><button type="button" tabindex="-1" data-r="3" data-k="1">3</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="2">6</button></td><td class="sq"><button type="button" tabindex="-1" data-r="3" data-k="3">9</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="4">12</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="5">15</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="6">18</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="7">21</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="8">24</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="9">27</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="10">30</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="11">33</button></td><td><button type="button" tabindex="-1" data-r="3" data-k="12">36</button></td></tr><tr><th scope="row">4</th><td><button type="button" tabindex="-1" data-r="4" data-k="1">4</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="2">8</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="3">12</button></td><td class="sq"><button type="button" tabindex="-1" data-r="4" data-k="4">16</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="5">20</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="6">24</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="7">28</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="8">32</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="9">36</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="10">40</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="11">44</button></td><td><button type="button" tabindex="-1" data-r="4" data-k="12">48</button></td></tr><tr><th scope="row">5</th><td><button type="button" tabindex="-1" data-r="5" data-k="1">5</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="2">10</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="3">15</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="4">20</button></td><td class="sq"><button type="button" tabindex="-1" data-r="5" data-k="5">25</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="6">30</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="7">35</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="8">40</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="9">45</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="10">50</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="11">55</button></td><td><button type="button" tabindex="-1" data-r="5" data-k="12">60</button></td></tr><tr><th scope="row">6</th><td><button type="button" tabindex="-1" data-r="6" data-k="1">6</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="2">12</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="3">18</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="4">24</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="5">30</button></td><td class="sq"><button type="button" tabindex="-1" data-r="6" data-k="6">36</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="7">42</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="8">48</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="9">54</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="10">60</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="11">66</button></td><td><button type="button" tabindex="-1" data-r="6" data-k="12">72</button></td></tr><tr><th scope="row">7</th><td><button type="button" tabindex="-1" data-r="7" data-k="1">7</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="2">14</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="3">21</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="4">28</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="5">35</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="6">42</button></td><td class="sq"><button type="button" tabindex="-1" data-r="7" data-k="7">49</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="8">56</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="9">63</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="10">70</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="11">77</button></td><td><button type="button" tabindex="-1" data-r="7" data-k="12">84</button></td></tr><tr><th scope="row">8</th><td><button type="button" tabindex="-1" data-r="8" data-k="1">8</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="2">16</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="3">24</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="4">32</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="5">40</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="6">48</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="7">56</button></td><td class="sq"><button type="button" tabindex="-1" data-r="8" data-k="8">64</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="9">72</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="10">80</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="11">88</button></td><td><button type="button" tabindex="-1" data-r="8" data-k="12">96</button></td></tr><tr><th scope="row">9</th><td><button type="button" tabindex="-1" data-r="9" data-k="1">9</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="2">18</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="3">27</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="4">36</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="5">45</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="6">54</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="7">63</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="8">72</button></td><td class="sq"><button type="button" tabindex="-1" data-r="9" data-k="9">81</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="10">90</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="11">99</button></td><td><button type="button" tabindex="-1" data-r="9" data-k="12">108</button></td></tr><tr><th scope="row">10</th><td><button type="button" tabindex="-1" data-r="10" data-k="1">10</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="2">20</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="3">30</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="4">40</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="5">50</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="6">60</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="7">70</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="8">80</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="9">90</button></td><td class="sq"><button type="button" tabindex="-1" data-r="10" data-k="10">100</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="11">110</button></td><td><button type="button" tabindex="-1" data-r="10" data-k="12">120</button></td></tr><tr><th scope="row">11</th><td><button type="button" tabindex="-1" data-r="11" data-k="1">11</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="2">22</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="3">33</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="4">44</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="5">55</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="6">66</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="7">77</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="8">88</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="9">99</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="10">110</button></td><td class="sq"><button type="button" tabindex="-1" data-r="11" data-k="11">121</button></td><td><button type="button" tabindex="-1" data-r="11" data-k="12">132</button></td></tr><tr><th scope="row">12</th><td><button type="button" tabindex="-1" data-r="12" data-k="1">12</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="2">24</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="3">36</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="4">48</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="5">60</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="6">72</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="7">84</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="8">96</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="9">108</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="10">120</button></td><td><button type="button" tabindex="-1" data-r="12" data-k="11">132</button></td><td class="sq"><button type="button" tabindex="-1" data-r="12" data-k="12">144</button></td></tr></tbody>
+  </table>
+</section>
+
+<section class="games" id="games">
+  <div class="intro"><h2>26 款小遊戲</h2><p>不想打怪的時候，還有這些。數獨、找規律、看時鐘、找零錢，分三個難度。</p></div>
+  <div class="games__body">
+    <div class="shelves"><div><h3>入門</h3><ul><li class="g-green">數數樂園</li><li class="g-blue">數一數</li><li class="g-red">比大小</li><li class="g-teal">比長短</li><li class="g-slate">影子配對</li><li class="g-brown">火眼金睛</li><li class="g-orange">加減乘</li><li class="g-purple">數字跳跳河</li></ul></div><div><h3>進階</h3><ul><li class="g-pink">九宮格尋寶</li><li class="g-blue">鏡像對稱</li><li class="g-green">規律小偵探</li><li class="g-brown">尋寶數數</li><li class="g-indigo">時鐘小達人</li><li class="g-teal">公平分一分</li><li class="g-purple">方向小勇士</li><li class="g-slate">單字找找看</li><li class="g-teal">水果密碼</li><li class="g-indigo">邏輯天秤</li><li class="g-pink">水果數獨</li><li class="g-orange">小小商店</li><li class="g-teal">形狀拼拼樂</li></ul></div><div><h3>挑戰</h3><ul><li class="g-pink">記憶大考驗</li><li class="g-blue">數字進化</li><li class="g-orange">數字風暴</li><li class="g-purple">數字數獨</li><li class="g-slate">指令大師</li></ul></div></div>
+    <img class="phone" src="assets/shot/zh_hub.webp" alt="26 款小遊戲" width="560" height="1147" loading="lazy">
+  </div>
+</section>
+
+<section class="daily">
+  <div class="intro"><h2>每天玩一點就好</h2><p>沒有連續天數。隔幾天沒玩，什麼都不會歸零。</p></div>
+  <div class="trio"><article><div class="peek"><img src="assets/shot/zh_daily.webp" alt="練習分頁畫面" loading="lazy"></div><h3>每日任務</h3><p>先做 10 題程度測驗，之後照你的等級出題，完成就升一級。另有 30 秒限時挑戰和錯題複習。</p></article><article><div class="peek"><img src="assets/shot/zh_gauntlet.webp" alt="闖關中的小遊戲畫面" loading="lazy"></div><h3>闖關大冒險</h3><p>18 款小遊戲由易到難接成一趟，每關答對 3 題，全程只有 3 顆心，比誰最快通關。</p></article><article><div class="peek"><img src="assets/shot/zh_cards.webp" alt="收藏卡片的畫面" loading="lazy"></div><h3>收集夥伴</h3><p>當天答對 20 題就能免費十連抽。四個卡池各 48 張，抽到的夥伴能帶進戰鬥。</p></article></div>
+</section>
+
+<section class="faq" id="faq">
+  <h2>常見問題</h2>
+  <div><details open><summary>數學遊樂園要付費嗎？</summary><p>免費下載，App 裡沒有要付錢的項目，也不需要帳號。</p></details><details><summary>有廣告嗎？</summary><p>有兩種。部分內頁底部有橫幅，例如卡片圖鑑、成就和設定；獎勵影片只有你自己點了才會播放。五個主分頁和遊玩畫面都不放橫幅。</p></details><details><summary>沒有網路能玩嗎？</summary><p>遊戲內容不需要網路。廣告和看影片拿獎勵才需要連線。</p></details><details><summary>適合什麼程度？</summary><p>從 20 以內加減，到二位數乘除、混合運算與括號都有，難度會依你的表現調整。目標對象是 13 歲以上的一般玩家。</p></details><details><summary>乘法表練到多少？</summary><p>練到 12×12。可以聽朗誦、做小考，也能看自己完成了幾行。</p></details><details><summary>進度存在哪裡？</summary><p>名字、進度和設定都存在你的裝置上。</p></details><details><summary>支援哪些語言和手機？</summary><p>繁體中文和英文，題目可以朗讀。目前只有 Android 版，需要 Android 7.0 以上。</p></details></div>
+</section>
+
+<section class="end" style="background-image:url(assets/land.webp)">
+  <div><h2>第一層在等你。</h2><p>答對第一題，就出第一招。</p><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.mathapp&amp;hl=zh-TW">到 Google Play 免費下載</a></div>
+</section>
+</main>
+<footer>
+  <div><b>同工作室的其他遊戲</b><a href="https://stevechou168.github.io/cyber-spinner/">Cyber Spinner 官網</a><a href="https://play.google.com/store/apps/details?id=com.tdc.number">數字合成對戰：2048</a></div>
+  <div><a href="https://stevechou168.github.io/">永動創意工作室</a><a href="https://stevechou168.github.io/privacy-policy.html">隱私權政策</a><a href="en/" lang="en">English</a></div>
+  <small>Google Play 是 Google LLC 的商標。</small>
+</footer>
+<div class="dock"><a class="get get--dock" href="https://play.google.com/store/apps/details?id=com.tdc.mathapp&amp;hl=zh-TW">免費下載</a></div>
+<script id="copy" type="application/json">{"t":{"start":"選一個答案，出招。","add":"加法斬","sub":"治癒術","mul":"十字斬","div":"分裂斬","mix":"混合","hit":"打中了！","heal":"回復一顆心。","wrong":"答案是 {a}。再來一題。","cast":"牠出手了，少一顆心。","next":"打倒{m}！下一站：{w}。","castBar":"詠唱","winH":"五個世界，你都打過一場了。","winP":"塔有 50 層，每 5 層有一場首領戰，再往上還會輪迴。手機裡接著爬。","loseH":"心用完了。","loseP":"答錯不可惜，下一場從這個世界重新開始。","again":"再打一場","retry":"再試一次"},"floor":"第 {f} 層","hearts":"剩下 {n} 顆心","sound":["♪ 開音樂","♪ 關音樂"],"table":{"h":"12×12 乘法表","p":"點任何一格，看它怎麼來。遮住答案，就能考自己。","hide":"遮住答案","show":"顯示答案","pick":"點一格試試","swap":"{b} × {a} 也是 {p}，記一個就會兩個。","square":"{a} 乘自己，是平方數。","ask":"再點一次看答案。","more":"App 裡的乘法表可以聽朗誦、做小考，記錄背完哪幾行。","caption":"1 到 12 的乘法表"},"assets":"assets/","worlds":[{"id":"forest","name":"翡翠森林","mob":"啃葉青蟲","floors":"1–10"},{"id":"sea","name":"遺忘深海","mob":"電擊水母","floors":"11–20"},{"id":"inferno","name":"灰燼魔界","mob":"火鬃野豬","floors":"21–30"},{"id":"frost","name":"永凍冰原","mob":"霜牙寒狼","floors":"31–40"},{"id":"temple","name":"秩序神殿","mob":"沉默石像","floors":"41–50"}]}</script>
+<script src="site.js" defer></script>
+</body>
+</html>
