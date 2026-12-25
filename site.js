@@ -195,6 +195,51 @@
   requestAnimationFrame(tick);
   ask();
 
+  /* ---- the trailer has its own music ---- */
+  var film = $('trailer');
+  film.addEventListener('play', function () { if (sound.song) sound.song.pause(); });
+  ['pause', 'ended'].forEach(function (e) {
+    film.addEventListener(e, function () { if (sound.on && sound.song && !game.over) sound.song.play().catch(function () {}); });
+  });
+
+  /* ---- ten cards: the app's odds (27 common, 12 rare, 6 epic, 3 legendary), and never ten commons in a row ---- */
+  var D = C.draw, deck = Array.prototype.slice.call($('deck').querySelectorAll('.flip')), owned = {};
+  var FROM = [0, 27, 39, 45, 48];
+  function roll() { var r = Math.random() * 100; return r < 1 ? 3 : r < 5 ? 2 : r < 25 ? 1 : 0; }
+  function load(id) {
+    return new Promise(function (ok) { var i = new Image(); i.onload = i.onerror = function () { ok(i); }; i.alt = ''; i.src = C.assets + 'card/' + id + '.webp'; });
+  }
+  $('pull').addEventListener('click', function () {
+    var button = this, tiers = deck.map(roll);
+    if (!Math.max.apply(null, tiers)) { do { tiers[9] = roll(); } while (!tiers[9]); }
+    var picks = tiers.map(function (t) { return { t: t, card: C.cards[rnd(FROM[t], FROM[t + 1] - 1)] }; });
+    button.disabled = true;
+    $('tally').textContent = '';
+    deck.forEach(function (d) { d.classList.remove('open'); });
+    fx('flip');
+    var turned = new Promise(function (ok) { setTimeout(ok, calm ? 0 : 450); });
+    Promise.all(picks.map(function (p) { return load(p.card[0]); }).concat(turned)).then(function (images) {
+      picks.forEach(function (p, i) {
+        var face = deck[i].lastElementChild, name = document.createElement('b');
+        name.textContent = p.card[1];
+        name.setAttribute('aria-label', p.card[1] + ', ' + D.rarity[p.t]);
+        face.replaceChildren(images[i], name);
+        deck[i].className = 'flip r' + p.t;
+        owned[p.card[0]] = true;
+        setTimeout(function () {
+          deck[i].classList.add('open');
+          if (p.t) fx(['', 'rare', 'epic', 'legendary'][p.t]);
+        }, calm ? 0 : 130 * i + (p.t > 1 ? 250 : 0));
+      });
+      setTimeout(function () {
+        var best = picks.reduce(function (a, b) { return b.t > a.t ? b : a; });
+        $('tally').textContent = fill(D.best, { r: D.rarity[best.t], c: best.card[1] }) + '\n' + fill(D.tally, { n: Object.keys(owned).length });
+        button.textContent = D.again;
+        button.disabled = false;
+      }, calm ? 0 : 1900);
+    });
+  });
+
   /* ---- times table ---- */
   var grid = $('grid'), cells = {}, heads = grid.querySelectorAll('thead th'), rows = grid.querySelectorAll('tbody th'), at = null;
   grid.querySelectorAll('button').forEach(function (b) { cells[b.dataset.r + ',' + b.dataset.k] = b; });
